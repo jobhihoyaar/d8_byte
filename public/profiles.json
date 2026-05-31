@@ -1,0 +1,45 @@
+[
+    {
+      "id": 1,
+      "name": "Leah",
+      "bio": "A creative designer.",
+      "avatar": "https://images.unsplash.com/photo-1723299942794-b1fe9f285d5b?q=80&w=1336&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://plus.unsplash.com/premium_photo-1661337105814-ece9cf691363?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 2,
+      "name": "Sophia",
+      "bio": "A creative designer.",
+      "avatar": "https://images.unsplash.com/photo-1541823709867-1b206113eafd?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://images.unsplash.com/photo-1555212329-d7e5f6f26569?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 3,
+      "name": "Sarah",
+      "bio": "A creative designer.",
+      "avatar": "https://images.unsplash.com/photo-1623691595244-9467aa22dbc8?q=80&w=1527&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://media.istockphoto.com/id/1272242382/photo/arabian-woman-training-outdoors.webp?a=1&b=1&s=612x612&w=0&k=20&c=w9j8XLi_SymkrjQGXbVnEmaqaKk6iNUM5lasW5EnVAI="
+    },
+    {
+      "id": 4,
+      "name": "Juhi",
+      "bio": "A creative designer.",
+      "avatar": "https://images.unsplash.com/photo-1632686427434-740e5948f9b2?q=80&w=1364&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://images.unsplash.com/photo-1707481237534-7fe4e6e12847?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 5,
+      "name": "Idli",
+      "bio": "A creative designer.",
+      "avatar": "https://plus.unsplash.com/premium_photo-1711609634410-c6c8dbef76ab?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://images.unsplash.com/photo-1623026812040-16f1ba255663?q=80&w=1364&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": 6,
+      "name": "Shaalu",
+      "bio": "A creative designer.",
+      "avatar": "https://images.unsplash.com/photo-1720952118796-87e374ceec00?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "image": "https://images.unsplash.com/photo-1631242363473-b8293251565c?q=80&w=1365&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ]
+  

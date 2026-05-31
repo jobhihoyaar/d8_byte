@@ -1,0 +1,32 @@
+export type Event = {
+    id?: string;
+    about: string;
+    attendeeListVisibility: string;
+    attendees: {
+        joinedAt: any;
+        name: string;
+        profilePic: string;
+        userId: string;
+    }[];
+    address: string;
+    cover: string;
+    createdAt: any;
+    createdBy: string;
+    dateTime: string;
+    end: any;
+    geohash: string | null;
+    going: number;
+    host: string;
+    images: string[];
+    latitude: string | null;
+    longitude: string | null;
+    max: number;
+    maxAttendees: number;
+    plan: string;
+    showAttendees: boolean;
+    title: string;
+    type: "private" | "public";
+    updatedAt: any;
+    visibility: "private" | "public";
+    when: any;
+};
